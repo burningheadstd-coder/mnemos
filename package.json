@@ -1,0 +1,22 @@
+{
+  "name": "mnemos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Black box recorder for AI agents: tamper-evident receipts, passkey approvals, hourly Merkle seals.",
+  "type": "module",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "demo": "node src/demo-agent.ts",
+    "mcp": "node src/mcp-server.ts",
+    "cli": "node src/cli.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "@simplewebauthn/server": "^13.1.0",
+    "viem": "^2.31.0",
+    "yaml": "^2.8.0",
+    "zod": "^3.25.0"
+  }
+}

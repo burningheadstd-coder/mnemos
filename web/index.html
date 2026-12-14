@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mnemos | Black box recorder for AI agents</title>
+<meta name="description" content="Every tool call your agent makes becomes a receipt bound to the prompt and memory it saw, sealed every hour. Big payments wait for your passkey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/mark.svg">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Mnemos home">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><use href="img/mark.svg#m"/></svg>
+    <span>Mnemos</span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#top" class="on">Home</a>
+    <a href="#caps">How it works</a>
+    <a href="app/">Dashboard</a>
+    <a href="app/" class="pill">Get started</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero dark">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i>Black box recorder for AI agents</p>
+    <h1 class="h-hero">Agents that act<br>leave receipts<br>you can <span class="rot" id="rot">verify</span><b class="dot">.</b></h1>
+    <p class="lede">Every tool call your agent makes is bound to the prompt and memory it saw, hash-chained and sealed every hour. Payments above your limit wait for your passkey.</p>
+    <div class="ctas">
+      <a class="btn" href="app/">Open the dashboard</a>
+      <a class="btn-text" href="#caps">How it works</a>
+    </div>
+    <dl class="hstats">
+      <div><dt>1h</dt><dd>Seal interval</dd></div>
+      <div><dt>0</dt><dd>Keys in the agent</dd></div>
+      <div><dt>SHA-256</dt><dd>Hash chain</dd></div>
+      <div><dt>5 min</dt><dd>Passkey expiry</dd></div>
+    </dl>
+  </div>
+  <div class="hero-art">
+    <canvas id="bust" aria-label="Marble bust of Mnemosyne, drawn in halftone dots that scatter under the cursor" role="img"></canvas>
+  </div>
+  <span class="scroll-hint">Scroll</span>
+  <button class="pause" id="pause" aria-label="Pause animation" aria-pressed="false">
+    <svg viewBox="0 0 12 12" aria-hidden="true"><rect x="3" y="2.5" width="2" height="7"/><rect x="7" y="2.5" width="2" height="7"/></svg>
+  </button>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-label="Built with">
+  <div class="track">
+    <span>MCP</span><span>Anthropic</span><span>OpenAI</span><span>Ollama</span><span>vLLM</span><span>WebAuthn</span><span>RFC 8785</span><span>SHA-256</span><span>Merkle</span><span>ed25519</span><span>Robinhood Chain</span><span>Postgres</span><span>AES-256-GCM</span><span>Foundry</span><span>TypeScript</span>
+  </div>
+</div>
+
+<!-- WHY -->
+<section class="why light">
+  <img class="why-art" src="img/column.jpg" alt="" loading="lazy">
+  <div class="why-copy">
+    <p class="eyebrow"><i></i>§01 — Why it exists</p>
+    <p class="why-text">Most agent logs are text files anyone can edit. We record what your agent <em>saw</em>, what it <em>did</em> and who <em>approved</em> it, <em>sealed</em> every hour so that not even <em>we</em> can rewrite it.</p>
+  </div>
+</section>
+
+<!-- CAPABILITIES (pinned) -->
+<section class="caps dark" id="caps">
+  <div class="caps-stick">
+    <article class="cap intro" data-i="0">
+      <div class="cap-copy">
+        <p class="eyebrow"><i></i>§02 — How it works</p>
+        <h2 class="h-big">Proof at<br>every<br>step<b class="dot">.</b></h2>
+        <p class="hint">↓ Scroll to explore</p>
+      </div>
+      <figure class="cap-art"><img src="img/owl.jpg" alt="Marble owl on an ionic capital"></figure>
+    </article>
+
+    <article class="cap" data-i="1">
+      <div class="cap-copy">
+        <p class="count"><span>01 / 05</span><i></i>Capabilities</p>
+        <h2 class="h-cap">Record<b class="dot">.</b></h2>
+        <p class="cap-lede">Every tool call becomes a receipt bound to the exact prompt, memory and model that produced it.</p>
+        <ul>
+          <li>Prompt and memory snapshot hashed (RFC 8785)</li>
+          <li>Model id and params taken from the response</li>
+          <li>Args and result committed with a per-entry salt</li>
+          <li>Chained to the receipt before it</li>
+        </ul>
+        <p class="tech">MCP · Anthropic · OpenAI · Postgres</p>
+      </div>
+      <figure class="cap-art"><img src="img/scribe.jpg" alt="Marble scribe writing on a wax tablet"></figure>
+    </article>
+
+    <article class="cap flip" data-i="2">
+      <div class="cap-copy">
+        <p class="count"><span>02 / 05</span><i></i>Capabilities</p>
+        <h2 class="h-cap">Policy<b class="dot">.</b></h2>
+        <p class="cap-lede">A short YAML file decides which actions run on their own and which wait for a person.</p>
+        <ul>
+          <li>Amount of Rp1,000,000 or more</li>
+          <li>Payee never paid before</li>
+          <li>Bank account changed since the last invoice</li>
+          <li>Unknown sender domain raises one tier</li>
+        </ul>
+        <p class="tech">YAML · Vendor registry</p>
+      </div>
+      <figure class="cap-art"><img src="img/themis.jpg" alt="Marble Themis holding balance scales"></figure>
+    </article>
+
+    <article class="cap" data-i="3">
+      <div class="cap-copy">
+        <p class="count"><span>03 / 05</span><i></i>Capabilities</p>
+        <h2 class="h-cap">Approve<b class="dot">.</b></h2>
+        <p class="cap-lede">Big actions wait for your passkey. What the approval page shows is exactly what you sign.</p>
+        <ul>
+          <li>Challenge carries the action hash</li>
+          <li>Single use, expires in five minutes</li>
+          <li>Executor rejects any change to the args</li>
+          <li>Payment keys live in the executor, never the agent</li>
+        </ul>
+        <p class="tech">WebAuthn · Passkeys</p>
+      </div>
+      <figure class="cap-art"><img src="img/seal.jpg" alt="Marble hand pressing a signet ring into wax"></figure>
+    </article>
+
+    <article class="cap flip" data-i="4">
+      <div class="cap-copy">
+        <p class="count"><span>04 / 05</span><i></i>Capabilities</p>
+        <h2 class="h-cap">Seal<b class="dot">.</b></h2>
+        <p class="cap-lede">Every hour the receipts are rolled into one Merkle root, signed and anchored on-chain.</p>
+        <ul>
+          <li>One Merkle root per hour</li>
+          <li>Signed with the sealer's ed25519 key</li>
+          <li>Published at /seals</li>
+          <li>Anchored to SealAnchor on Robinhood Chain</li>
+        </ul>
+        <p class="tech">ed25519 · Foundry · Robinhood Chain</p>
+      </div>
+      <figure class="cap-art"><img src="img/chronos.jpg" alt="Marble Chronos holding an hourglass"></figure>
+    </article>
+
+    <article class="cap" data-i="5">
+      <div class="cap-copy">
+        <p class="count"><span>05 / 05</span><i></i>Capabilities</p>
+        <h2 class="h-cap">Replay<b class="dot">.</b></h2>
+        <p class="cap-lede">When a payment goes wrong, rerun the decision with the same memory, then without the suspect one.</p>
+        <ul>
+          <li>Snapshot restored by its hash</li>
+          <li>Same model, same params</li>
+          <li>Exact diff on local models, marked “similar” on APIs</li>
+          <li>Drop one memory and see if the decision changes</li>
+        </ul>
+        <p class="tech">Ollama · vLLM · CLI</p>
+      </div>
+      <figure class="cap-art"><img src="img/janus.jpg" alt="Marble bust of two-faced Janus"></figure>
+    </article>
+
+    <nav class="tabs" aria-label="Capabilities">
+      <button data-go="1"><i><b></b></i><span>01</span>Record</button>
+      <button data-go="2"><i><b></b></i><span>02</span>Policy</button>
+      <button data-go="3"><i><b></b></i><span>03</span>Approve</button>
+      <button data-go="4"><i><b></b></i><span>04</span>Seal</button>
+      <button data-go="5"><i><b></b></i><span>05</span>Replay</button>
+    </nav>
+  </div>
+</section>
+
+<!-- RISK TIERS (circle reveal) -->
+<section class="tiers-wrap" id="tiers">
+  <div class="tiers-stick">
+    <div class="tiers light" id="tiersPane">
+      <div class="tiers-in">
+        <p class="eyebrow"><i></i>§03 — Risk tiers</p>
+        <h2 class="h-two">From a routine call<br><span>to a changed bank account.</span></h2>
+        <div class="tiers-grid">
+          <div class="acc" role="radiogroup" aria-label="Risk tier">
+            <button class="row on" role="radio" aria-checked="true" data-t="0">
+              <span class="r"></span><span class="t">Routine</span><span class="m">Runs alone</span>
+              <span class="d">Under your limit, to a payee you have paid before. It runs on its own and still leaves a receipt.</span>
+            </button>
+            <button class="row" role="radio" aria-checked="false" data-t="1">
+              <span class="r"></span><span class="t">High risk</span><span class="m">Passkey</span>
+              <span class="d">Rp1,000,000 or more, or a payee never paid before. The action waits until you approve it with your passkey.</span>
+            </button>
+            <button class="row" role="radio" aria-checked="false" data-t="2">
+              <span class="r"></span><span class="t">Critical</span><span class="m">Passkey + source</span>
+              <span class="d">The bank account differs from the last invoice. The approval page shows which memory asked for it, and where that memory came from.</span>
+            </button>
+            <label class="row sw">
+              <input type="checkbox" id="anchor">
+              <span class="toggle" aria-hidden="true"></span><span class="t">Anchor on-chain</span><span class="m">Every hour</span>
+              <span class="d">Each hourly root is written to SealAnchor on Robinhood Chain, so the log cannot be rewritten once the hour closes.</span>
+            </label>
+          </div>
+          <div class="draw" aria-hidden="true">
+            <svg id="drawing" viewBox="0 0 520 520"></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="nums dark">
+  <p class="eyebrow"><i></i>§04 — Numbers</p>
+  <h2 class="h-mid">Integrity, not promises.</h2>
+  <dl class="bign">
+    <div><dt><span data-to="1">0</span><small>h</small></dt><dd>Between seals</dd></div>
+    <div><dt><span data-to="0">0</span><small> keys</small></dt><dd>Held by the agent</dd></div>
+    <div><dt><span data-to="5">0</span><small>min</small></dt><dd>Passkey challenge lifetime</dd></div>
+    <div><dt><span data-to="3">0</span><small> rules</small></dt><dd>Policy out of the box</dd></div>
+  </dl>
+</section>
+
+<!-- NEXT -->
+<section class="next light" id="next">
+  <div class="next-copy">
+    <p class="eyebrow"><i></i>§05 — Next move</p>
+    <h2 class="h-two solid">Put a recorder<br>on your agent.</h2>
+    <p class="next-lede">Wrap your tools once. Every call after that leaves a receipt anyone can verify, without trusting us.</p>
+    <div class="ctas">
+      <a class="btn dark-btn" href="https://github.com/burningheadstd-coder/mnemos/blob/main/ENGINE.md">Read the receipt spec <span aria-hidden="true">↗</span></a>
+      <a class="btn-text ink" href="#tiers">See the risk tiers <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <img class="next-art" src="img/hand.jpg" alt="Marble hand holding a sealed scroll" loading="lazy">
+</section>
+
+</main>
+
+<footer class="foot dark">
+  <div class="foot-top">
+    <div>
+      <a class="brand big" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><use href="img/mark.svg#m"/></svg><span>Mnemos</span></a>
+      <p>Proof for agents that act.</p>
+    </div>
+    <ul><li><a href="#top">Home</a></li><li><a href="#caps">How it works</a></li><li><a href="#tiers">Risk tiers</a></li></ul>
+    <ul><li><a href="app/">Dashboard</a></li><li><a href="https://github.com/burningheadstd-coder/mnemos/blob/main/ENGINE.md">Receipt spec</a></li><li><a href="https://github.com/burningheadstd-coder/mnemos">GitHub</a></li></ul>
+  </div>
+  <p class="copy">© 2026 Mnemos. A receipt proves what the agent saw and did, not that the decision was right.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
